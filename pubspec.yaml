@@ -1,0 +1,36 @@
+name: trendspark
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Firebase Core
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_messaging: ^14.7.9
+  # State Management (Production Standard)
+  flutter_riverpod: ^2.4.9
+  # Routing
+  go_router: ^12.1.1
+  # UI & Utilities
+  google_fonts: ^6.1.0
+  cached_network_image: ^3.3.0
+  flutter_animate: ^4.3.0 # For premium animations
+  intl: ^0.19.0 # Date formatting
+  shimmer: ^3.0.0 # Skeleton loaders
+  equatable: ^2.0.5 # Value equality
+  uuid: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

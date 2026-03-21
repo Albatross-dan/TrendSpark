@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250451023910",
+    "project_id": "trendspark-5ba26",
+    "storage_bucket": "trendspark-5ba26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250451023910:android:6b99d6d051a5f2c5fe6ee7",
+        "android_client_info": {
+          "package_name": "com.example.creator_trends_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJu0CtVES8ve-Uwn_rumv7rOMgGqZSfkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
